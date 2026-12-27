@@ -310,7 +310,8 @@
             "telegram_user_id": "={{ $json.tg_user_id }}",
             "telegram_username": "={{ $json.username }}",
             "dm_optin_at": "={{ $now.toISO() }}",
-            "dm_status": "ok"
+            "dm_status": "ok",
+            "dm_enabled": true
           }
         },
         "options": {}
